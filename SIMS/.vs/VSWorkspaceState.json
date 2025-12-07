@@ -1,0 +1,16 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\Views",
+    "\\Views\\Dashboard",
+    "\\Views\\Login",
+    "\\Views\\Shared",
+    "\\Views\\Shared\\Partials",
+    "\\Views\\Student",
+    "\\Views\\Teacher",
+    "\\wwwroot",
+    "\\wwwroot\\css"
+  ],
+  "SelectedNode": "\\Views\\Shared\\Partials\\_Sidebar.cshtml",
+  "PreviewInSolutionExplorer": false
+}
