@@ -1,0 +1,14 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\SIMS",
+    "\\SIMS\\Controllers",
+    "\\SIMS\\Views",
+    "\\SIMS\\Views\\Shared",
+    "\\SIMS\\Views\\Shared\\Partials",
+    "\\SIMS\\wwwroot",
+    "\\SIMS\\wwwroot\\css"
+  ],
+  "SelectedNode": "\\SIMS\\Views\\Shared\\Partials\\_Footer.cshtml",
+  "PreviewInSolutionExplorer": false
+}

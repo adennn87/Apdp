@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\Admin\\Documents\\SIMS_APDP\\SIMS\\SIMS.csproj": {}
+    "C:\\Users\\Admin\\Downloads\\Apdp\\SIMS\\SIMS.csproj": {}
   },
   "projects": {
-    "C:\\Users\\Admin\\Documents\\SIMS_APDP\\SIMS\\SIMS.csproj": {
+    "C:\\Users\\Admin\\Downloads\\Apdp\\SIMS\\SIMS.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\Admin\\Documents\\SIMS_APDP\\SIMS\\SIMS.csproj",
+        "projectUniqueName": "C:\\Users\\Admin\\Downloads\\Apdp\\SIMS\\SIMS.csproj",
         "projectName": "SIMS",
-        "projectPath": "C:\\Users\\Admin\\Documents\\SIMS_APDP\\SIMS\\SIMS.csproj",
+        "projectPath": "C:\\Users\\Admin\\Downloads\\Apdp\\SIMS\\SIMS.csproj",
         "packagesPath": "C:\\Users\\Admin\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\Admin\\Documents\\SIMS_APDP\\SIMS\\obj\\",
+        "outputPath": "C:\\Users\\Admin\\Downloads\\Apdp\\SIMS\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

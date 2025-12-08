@@ -53,7 +53,7 @@ a {
 
 /* --- Navbar --- */
 .sb-topnav {
-    background-color: #fff !important;
+    background-color: lightblue;
     border-bottom: 1px solid #dee2e6;
     color: #212529;
 }
@@ -81,12 +81,12 @@ a {
 
 /* --- Sidebar --- */
 .sb-sidenav-light {
-    background-color: deepskyblue;
+    background-color: lightblue;
     border-right: 1px solid #dee2e6;
 }
 
     .sb-sidenav-light .sb-sidenav-menu .sb-sidenav-menu-heading {
-        color: #6c757d;
+        color: black;
         font-weight: bold;
         font-size: 0.9rem;
         text-transform: uppercase;
@@ -97,7 +97,7 @@ a {
     }
 
         .sb-sidenav-light .sb-sidenav-menu .nav-link .sb-nav-link-icon {
-            color: #adb5bd;
+            color: black;
         }
 
         .sb-sidenav-light .sb-sidenav-menu .nav-link:hover {
@@ -114,7 +114,7 @@ a {
             }
 
     .sb-sidenav-light .sb-sidenav-footer {
-        background-color: #e9ecef;
+        background-color: lightblue;
         border-top: 1px solid #dee2e6;
     }
 
